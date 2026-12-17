@@ -3,6 +3,12 @@ and as of recently focused on [bootc](https://github.com/containers/bootc/).
 
 I'm a big fan of Rust.
 
+## A note on identities
+
+I also use [@walters-rh](https://github.com/walters-rh), my Red Hat
+identity (my current employer), for Red Hat–related work. It's the same
+person — this account is my personal one.
+
 Other things I currently maintain include:
 
 - https://github.com/coreos/cargo-vendor-filterer/
